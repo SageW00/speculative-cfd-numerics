@@ -1,0 +1,5 @@
+[
+  {"tool": "preview_start", "input": {"projectId": "add5c38e-699f-4850-9799-8e016c2b1579"}},
+  {"tool": "screenshot_responsive", "input": {"projectId": "add5c38e-699f-4850-9799-8e016c2b1579", "widths": [1440, 768, 390], "pagePath": "/"}},
+  {"tool": "preview_stop", "input": {"projectId": "add5c38e-699f-4850-9799-8e016c2b1579"}}
+]

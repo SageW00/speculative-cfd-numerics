@@ -1,0 +1,562 @@
+[webstudio mcp] single-op-call list-instances started
+[webstudio mcp] single-op-call list-instances succeeded in 229ms; committed=false
+{
+  "ok": true,
+  "data": {
+    "instances": [
+      {
+        "id": "rHcosfOY0vwssL3JrN22k",
+        "component": "ws:element",
+        "tag": "body",
+        "childCount": 12,
+        "depth": 0,
+        "record": {
+          "type": "instance",
+          "id": "rHcosfOY0vwssL3JrN22k",
+          "component": "ws:element",
+          "tag": "body",
+          "children": [
+            {
+              "type": "id",
+              "value": "dUj0EtR8nouMRxGByesl5"
+            },
+            {
+              "type": "id",
+              "value": "RUpsCZWf0AMmgLWT-IkBG"
+            },
+            {
+              "type": "id",
+              "value": "Ri8rLtjVNRcJa86PuiPmq"
+            },
+            {
+              "type": "id",
+              "value": "K--qjB0hdId0hNYfQRdg7"
+            },
+            {
+              "type": "id",
+              "value": "m3mQKoTLCUuzEtMi-6Mik"
+            },
+            {
+              "type": "id",
+              "value": "UVQpTHudGWEPfzZtiQzEN"
+            },
+            {
+              "type": "id",
+              "value": "lXcoRaLtrjwk-I1dWOK0f"
+            },
+            {
+              "type": "id",
+              "value": "A6El5e_CrfX0YF3-4I0ro"
+            },
+            {
+              "type": "id",
+              "value": "M_0HlErBsEz2nojxPP_GD"
+            },
+            {
+              "type": "id",
+              "value": "ph5oj3C86YaR5a0ECR_d2"
+            },
+            {
+              "type": "id",
+              "value": "R4DLqjtbVfOwAIDGMi5hF"
+            },
+            {
+              "type": "id",
+              "value": "Yw1Rswh6jLKeCBDEKNglI"
+            }
+          ]
+        }
+      },
+      {
+        "id": "dUj0EtR8nouMRxGByesl5",
+        "component": "ws:element",
+        "tag": "nav",
+        "label": "Navigator",
+        "childCount": 1,
+        "depth": 1,
+        "parentId": "rHcosfOY0vwssL3JrN22k",
+        "indexWithinParent": 0,
+        "record": {
+          "type": "instance",
+          "id": "dUj0EtR8nouMRxGByesl5",
+          "component": "ws:element",
+          "tag": "nav",
+          "label": "Navigator",
+          "children": [
+            {
+              "type": "id",
+              "value": "nGYRdns3i8Yhwh6pixQtN"
+            }
+          ]
+        }
+      },
+      {
+        "id": "nGYRdns3i8Yhwh6pixQtN",
+        "component": "ws:element",
+        "tag": "div",
+        "childCount": 3,
+        "depth": 2,
+        "parentId": "dUj0EtR8nouMRxGByesl5",
+        "indexWithinParent": 0,
+        "record": {
+          "type": "instance",
+          "id": "nGYRdns3i8Yhwh6pixQtN",
+          "component": "ws:element",
+          "tag": "div",
+          "children": [
+            {
+              "type": "id",
+              "value": "UN27y74Ah7FJTEmafov-H"
+            },
+            {
+              "type": "id",
+              "value": "kMA53Jpwl6RFIte7lykJY"
+            },
+            {
+              "type": "id",
+              "value": "fUnKaKBCnw5FLPgQuNGpO"
+            }
+          ]
+        }
+      },
+      {
+        "id": "UN27y74Ah7FJTEmafov-H",
+        "component": "ws:element",
+        "tag": "a",
+        "label": "Home",
+        "childCount": 1,
+        "depth": 3,
+        "parentId": "nGYRdns3i8Yhwh6pixQtN",
+        "indexWithinParent": 0,
+        "record": {
+          "type": "instance",
+          "id": "UN27y74Ah7FJTEmafov-H",
+          "component": "ws:element",
+          "tag": "a",
+          "label": "Home",
+          "children": [
+            {
+              "type": "id",
+              "value": "yeCMvqQ_rh7TmOpgVafqz"
+            }
+          ]
+        }
+      },
+      {
+        "id": "yeCMvqQ_rh7TmOpgVafqz",
+        "component": "Image",
+        "childCount": 0,
+        "depth": 4,
+        "parentId": "UN27y74Ah7FJTEmafov-H",
+        "indexWithinParent": 0,
+        "record": {
+          "type": "instance",
+          "id": "yeCMvqQ_rh7TmOpgVafqz",
+          "component": "Image",
+          "children": []
+        }
+      },
+      {
+        "id": "kMA53Jpwl6RFIte7lykJY",
+        "component": "ws:element",
+        "tag": "div",
+        "label": "webpage links",
+        "childCount": 6,
+        "depth": 3,
+        "parentId": "nGYRdns3i8Yhwh6pixQtN",
+        "indexWithinParent": 1,
+        "record": {
+          "type": "instance",
+          "id": "kMA53Jpwl6RFIte7lykJY",
+          "component": "ws:element",
+          "tag": "div",
+          "label": "webpage links",
+          "children": [
+            {
+              "type": "id",
+              "value": "wDJPZ_WS05IurtMFAibGB"
+            },
+            {
+              "type": "id",
+              "value": "FQuN_d0rfXG-KS0_zTC7G"
+            },
+            {
+              "type": "id",
+              "value": "B7ClLLitJPiyRv1Dw14fX"
+            },
+            {
+              "type": "id",
+              "value": "azUBw-4c2xIxHvEzB4B2H"
+            },
+            {
+              "type": "id",
+              "value": "n7DIAOiJQeQ46dLcUP2kA"
+            },
+            {
+              "type": "id",
+              "value": "IW0FJWb84GnMmXfgO4Jj9"
+            }
+          ]
+        }
+      },
+      {
+        "id": "wDJPZ_WS05IurtMFAibGB",
+        "component": "ws:element",
+        "tag": "a",
+        "label": "Expertise",
+        "childCount": 1,
+        "depth": 4,
+        "parentId": "kMA53Jpwl6RFIte7lykJY",
+        "indexWithinParent": 0,
+        "record": {
+          "type": "instance",
+          "id": "wDJPZ_WS05IurtMFAibGB",
+          "component": "ws:element",
+          "tag": "a",
+          "label": "Expertise",
+          "children": [
+            {
+              "type": "text",
+              "value": "Expertise"
+            }
+          ]
+        }
+      },
+      {
+        "id": "FQuN_d0rfXG-KS0_zTC7G",
+        "component": "ws:element",
+        "tag": "a",
+        "label": "SmartOptim®",
+        "childCount": 1,
+        "depth": 4,
+        "parentId": "kMA53Jpwl6RFIte7lykJY",
+        "indexWithinParent": 1,
+        "record": {
+          "type": "instance",
+          "id": "FQuN_d0rfXG-KS0_zTC7G",
+          "component": "ws:element",
+          "tag": "a",
+          "label": "SmartOptim®",
+          "children": [
+            {
+              "type": "text",
+              "value": "SmartOptim®"
+            }
+          ]
+        }
+      },
+      {
+        "id": "B7ClLLitJPiyRv1Dw14fX",
+        "component": "ws:element",
+        "tag": "a",
+        "label": "Case Studies",
+        "childCount": 1,
+        "depth": 4,
+        "parentId": "kMA53Jpwl6RFIte7lykJY",
+        "indexWithinParent": 2,
+        "record": {
+          "type": "instance",
+          "id": "B7ClLLitJPiyRv1Dw14fX",
+          "component": "ws:element",
+          "tag": "a",
+          "label": "Case Studies",
+          "children": [
+            {
+              "type": "text",
+              "value": "Case studies"
+            }
+          ]
+        }
+      },
+      {
+        "id": "azUBw-4c2xIxHvEzB4B2H",
+        "component": "ws:element",
+        "tag": "a",
+        "label": "Pricing",
+        "childCount": 1,
+        "depth": 4,
+        "parentId": "kMA53Jpwl6RFIte7lykJY",
+        "indexWithinParent": 3,
+        "record": {
+          "type": "instance",
+          "id": "azUBw-4c2xIxHvEzB4B2H",
+          "component": "ws:element",
+          "tag": "a",
+          "label": "Pricing",
+          "children": [
+            {
+              "type": "text",
+              "value": "Pricing"
+            }
+          ]
+        }
+      },
+      {
+        "id": "n7DIAOiJQeQ46dLcUP2kA",
+        "component": "ws:element",
+        "tag": "a",
+        "label": "FAQ",
+        "childCount": 1,
+        "depth": 4,
+        "parentId": "kMA53Jpwl6RFIte7lykJY",
+        "indexWithinParent": 4,
+        "record": {
+          "type": "instance",
+          "id": "n7DIAOiJQeQ46dLcUP2kA",
+          "component": "ws:element",
+          "tag": "a",
+          "label": "FAQ",
+          "children": [
+            {
+              "type": "text",
+              "value": "FAQ"
+            }
+          ]
+        }
+      },
+      {
+        "id": "IW0FJWb84GnMmXfgO4Jj9",
+        "component": "ws:element",
+        "tag": "a",
+        "label": "Contact",
+        "childCount": 1,
+        "depth": 4,
+        "parentId": "kMA53Jpwl6RFIte7lykJY",
+        "indexWithinParent": 5,
+        "record": {
+          "type": "instance",
+          "id": "IW0FJWb84GnMmXfgO4Jj9",
+          "component": "ws:element",
+          "tag": "a",
+          "label": "Contact",
+          "children": [
+            {
+              "type": "text",
+              "value": "Contact"
+            }
+          ]
+        }
+      },
+      {
+        "id": "fUnKaKBCnw5FLPgQuNGpO",
+        "component": "ws:element",
+        "tag": "a",
+        "label": "Book a call",
+        "childCount": 1,
+        "depth": 3,
+        "parentId": "nGYRdns3i8Yhwh6pixQtN",
+        "indexWithinParent": 2,
+        "record": {
+          "type": "instance",
+          "id": "fUnKaKBCnw5FLPgQuNGpO",
+          "component": "ws:element",
+          "tag": "a",
+          "label": "Book a call",
+          "children": [
+            {
+              "type": "text",
+              "value": "Book a call"
+            }
+          ]
+        }
+      },
+      {
+        "id": "RUpsCZWf0AMmgLWT-IkBG",
+        "component": "ws:element",
+        "tag": "section",
+        "label": "Hero",
+        "childCount": 1,
+        "depth": 1,
+        "parentId": "rHcosfOY0vwssL3JrN22k",
+        "indexWithinParent": 1,
+        "record": {
+          "type": "instance",
+          "id": "RUpsCZWf0AMmgLWT-IkBG",
+          "component": "ws:element",
+          "tag": "section",
+          "label": "Hero",
+          "children": [
+            {
+              "type": "id",
+              "value": "h6ZhgyXjONeNRSbej_-mX"
+            }
+          ]
+        }
+      },
+      {
+        "id": "h6ZhgyXjONeNRSbej_-mX",
+        "component": "ws:element",
+        "tag": "div",
+        "childCount": 1,
+        "depth": 2,
+        "parentId": "RUpsCZWf0AMmgLWT-IkBG",
+        "indexWithinParent": 0,
+        "record": {
+          "type": "instance",
+          "id": "h6ZhgyXjONeNRSbej_-mX",
+          "component": "ws:element",
+          "tag": "div",
+          "children": [
+            {
+              "type": "id",
+              "value": "gdOXilLVO85FhQZHFhgXD"
+            }
+          ]
+        }
+      },
+      {
+        "id": "gdOXilLVO85FhQZHFhgXD",
+        "component": "ws:element",
+        "tag": "div",
+        "childCount": 5,
+        "depth": 3,
+        "parentId": "h6ZhgyXjONeNRSbej_-mX",
+        "indexWithinParent": 0,
+        "record": {
+          "type": "instance",
+          "id": "gdOXilLVO85FhQZHFhgXD",
+          "component": "ws:element",
+          "tag": "div",
+          "children": [
+            {
+              "type": "id",
+              "value": "kXp9yiYdCas3sYpKGbhrA"
+            },
+            {
+              "type": "id",
+              "value": "6JtgR6wfbYFWejSnwqUDH"
+            },
+            {
+              "type": "id",
+              "value": "HuA3nKSl3tV4GBQgB9dzb"
+            },
+            {
+              "type": "id",
+              "value": "TR5o99S4JxNfmsAafIGAE"
+            },
+            {
+              "type": "id",
+              "value": "dehrtjl8qaa65rXE7McOc"
+            }
+          ]
+        }
+      },
+      {
+        "id": "kXp9yiYdCas3sYpKGbhrA",
+        "component": "ws:element",
+        "tag": "p",
+        "childCount": 1,
+        "depth": 4,
+        "parentId": "gdOXilLVO85FhQZHFhgXD",
+        "indexWithinParent": 0,
+        "record": {
+          "type": "instance",
+          "id": "kXp9yiYdCas3sYpKGbhrA",
+          "component": "ws:element",
+          "tag": "p",
+          "children": [
+            {
+              "type": "text",
+              "value": "Since 2008"
+            }
+          ]
+        }
+      },
+      {
+        "id": "6JtgR6wfbYFWejSnwqUDH",
+        "component": "ws:element",
+        "tag": "h1",
+        "label": "Headline",
+        "childCount": 1,
+        "depth": 4,
+        "parentId": "gdOXilLVO85FhQZHFhgXD",
+        "indexWithinParent": 1,
+        "record": {
+          "type": "instance",
+          "id": "6JtgR6wfbYFWejSnwqUDH",
+          "component": "ws:element",
+          "tag": "h1",
+          "label": "Headline",
+          "children": [
+            {
+              "type": "text",
+              "value": "CFD simulation that reduces drag, cuts costs, and gets results."
+            }
+          ]
+        }
+      },
+      {
+        "id": "HuA3nKSl3tV4GBQgB9dzb",
+        "component": "ws:element",
+        "tag": "p",
+        "childCount": 2,
+        "depth": 4,
+        "parentId": "gdOXilLVO85FhQZHFhgXD",
+        "indexWithinParent": 2,
+        "record": {
+          "type": "instance",
+          "id": "HuA3nKSl3tV4GBQgB9dzb",
+          "component": "ws:element",
+          "tag": "p",
+          "children": [
+            {
+              "type": "text",
+              "value": "We define the result upfront, run the simulation, and deliver a mesh + results package. We commit to your performance target — pressure drop, flow distribution, drag, heat transfer — before work begins; if we miss it, "
+            },
+            {
+              "type": "id",
+              "value": "n0bYPkIIL2Y09exOEs4ip"
+            }
+          ]
+        }
+      },
+      {
+        "id": "n0bYPkIIL2Y09exOEs4ip",
+        "component": "ws:element",
+        "tag": "b",
+        "childCount": 1,
+        "depth": 5,
+        "parentId": "HuA3nKSl3tV4GBQgB9dzb",
+        "indexWithinParent": 1,
+        "record": {
+          "type": "instance",
+          "id": "n0bYPkIIL2Y09exOEs4ip",
+          "component": "ws:element",
+          "tag": "b",
+          "children": [
+            {
+              "type": "text",
+              "value": "we re-work at no extra cost."
+            }
+          ]
+        }
+      }
+    ],
+    "detail": "verbose",
+    "total": 266,
+    "returnedCount": 20,
+    "nextCursor": "20",
+    "filters": {
+      "pageId": "tRi135poWNEuHTuFHUH6c"
+    }
+  },
+  "meta": {
+    "session": {
+      "operationId": "instances.list",
+      "projectId": "add5c38e-699f-4850-9799-8e016c2b1579",
+      "buildId": "46f15987-4d51-49cf-9c3b-fc6837b94c2d",
+      "version": 533,
+      "source": "local",
+      "commitStatus": "not-applicable",
+      "committed": false,
+      "namespaceCounts": {
+        "read": 3,
+        "write": 0,
+        "invalidated": 0,
+        "missing": 0
+      },
+      "diagnosticCount": 0,
+      "compatibilityVersion": "cli-project-session-v1"
+    }
+  }
+}

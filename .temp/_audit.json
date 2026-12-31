@@ -1,0 +1,101 @@
+{
+  "ok": true,
+  "data": {
+    "contractVersion": 2,
+    "projectVersion": 533,
+    "scopes": [
+      "accessibility"
+    ],
+    "pageFilter": {
+      "pageId": "tRi135poWNEuHTuFHUH6c",
+      "pagePath": "/",
+      "projectWideScopes": []
+    },
+    "summary": {
+      "total": 2,
+      "selectedTotal": 2,
+      "bySeverity": {
+        "error": 0,
+        "warning": 2,
+        "info": 0
+      },
+      "byScope": {
+        "accessibility": 2,
+        "security": 0,
+        "seo": 0,
+        "assets": 0,
+        "styles": 0,
+        "performance": 0,
+        "craft": 0
+      }
+    },
+    "skippedCheckCount": 0,
+    "manualCheckCount": 3,
+    "renderedCheckCount": 0,
+    "renderedIssueCount": 0,
+    "renderedFailureCount": 0,
+    "renderedState": "complete",
+    "renderedPlan": null,
+    "renderedCaptureSummary": {
+      "planned": 0,
+      "passed": 0,
+      "issues": 0,
+      "skipped": 0,
+      "failed": 0
+    },
+    "renderedCaptureStatuses": [],
+    "renderedArtifactManifest": null,
+    "generatedBuildSummary": null,
+    "nextCursor": null,
+    "profileStatuses": [],
+    "verbose": false,
+    "findings": [
+      {
+        "id": "accessibility/missing-image-description/assetId:rWd0SNCZJwxQmkQ-janBB/instanceId:yeCMvqQ_rh7TmOpgVafqz",
+        "scope": "accessibility",
+        "ruleId": "missing-image-description",
+        "severity": "warning",
+        "message": "Image asset has no description or decorative marker.",
+        "location": {
+          "instanceId": "yeCMvqQ_rh7TmOpgVafqz",
+          "assetId": "rWd0SNCZJwxQmkQ-janBB"
+        }
+      },
+      {
+        "id": "accessibility/missing-main-landmark/pageId:tRi135poWNEuHTuFHUH6c/pagePath:/",
+        "scope": "accessibility",
+        "ruleId": "missing-main-landmark",
+        "severity": "warning",
+        "message": "Page has no main landmark.",
+        "location": {
+          "pageId": "tRi135poWNEuHTuFHUH6c",
+          "pagePath": "/"
+        }
+      }
+    ],
+    "renderedIssueSummaries": [],
+    "renderedFailureSummaries": []
+  },
+  "meta": {
+    "command": "audit",
+    "projectId": "add5c38e-699f-4850-9799-8e016c2b1579",
+    "durationMs": 176,
+    "session": {
+      "operationId": "project.audit",
+      "projectId": "add5c38e-699f-4850-9799-8e016c2b1579",
+      "buildId": "46f15987-4d51-49cf-9c3b-fc6837b94c2d",
+      "version": 533,
+      "source": "local",
+      "commitStatus": "not-applicable",
+      "committed": false,
+      "namespaceCounts": {
+        "read": 11,
+        "write": 0,
+        "invalidated": 0,
+        "missing": 0
+      },
+      "diagnosticCount": 0,
+      "compatibilityVersion": "cli-project-session-v1"
+    }
+  }
+}

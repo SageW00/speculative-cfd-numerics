@@ -1,0 +1,1752 @@
+[webstudio mcp] single-op-call delete-instance started (dry run)
+[webstudio mcp] single-op-call delete-instance succeeded in 297ms; committed=false
+{
+  "ok": true,
+  "data": {
+    "instanceIds": [
+      "lLxZMbW_QXOJC9wQU9xjN",
+      "FJj1uO3gBylOuyigQS7rV",
+      "JiNPIvlCRaOz_MLrf_Z1e",
+      "xYa9A7LdxHZ--5LR9dVK7",
+      "x-32jr8oK_ga2vX5mXHY8",
+      "d2ixYSw-lTor71mz31c8j",
+      "viCq-6FSlV-9q-BL5Xdzk",
+      "XuaR_8RD6DQdyDHHToeLc",
+      "MdSf07bDdY9oBUhEOcUml",
+      "6Yo1bjG5_t6uDJ-UmYOzj",
+      "bCf5nnnFv7V_PYLRkb2Gi",
+      "HCoKcZ8lqjPLVO23VbiyE",
+      "g7piwdIizJhnfSr1kPufZ",
+      "EoQY9zIO4eF04yf3Xh6c5",
+      "9hYQSo-Fsp2Vp2q1xbja_",
+      "nOCRE4wZ-tL3wwjGqhRqA",
+      "nov89w_BZ-SWGbRvTdYTQ",
+      "JjmEbkuhrBvn6yvtmoEDo",
+      "fwGbnmezNAYaEHlqIVPZT",
+      "HcAIh0DKlevJAWgCXXsne",
+      "wSlEbPQkiSPTbiOEJfPrQ",
+      "fnYycDJ8nsjHPy-rbwOaN",
+      "SbxoRLW6nftHOlrreb6cl",
+      "KK-3mkN_GqAlp0nryEEF_",
+      "0RmphxXLuE7TpL5veZk7K",
+      "UPnChHjM4_jaUlpqYzKdY",
+      "FpS19wVwH8ogQwhoHw6Nd",
+      "vQLsUBLsEYqgG-E1ALG8r",
+      "Yzkw7FSfPDSkgRRBKLcsy",
+      "SI7DyF-HsAKZqnLUX3yWy",
+      "4QP5OWMtx-9ykzZIm5XFu",
+      "hZhzEQhdoQKmzICluYcWz",
+      "NTTibTc5MFIHj6sy9R_1_",
+      "oCpqeiv7OEcy1ItSyIoWZ",
+      "CFiom0Jtg8Fn3FKrPevoT",
+      "y-E2KhoY7fjwD2T_69UfE"
+    ]
+  },
+  "meta": {
+    "session": {
+      "operationId": "instances.delete",
+      "projectId": "add5c38e-699f-4850-9799-8e016c2b1579",
+      "buildId": "46f15987-4d51-49cf-9c3b-fc6837b94c2d",
+      "version": 533,
+      "source": "dry-run",
+      "commitStatus": "planned",
+      "committed": false,
+      "namespaceCounts": {
+        "read": 8,
+        "write": 8,
+        "invalidated": 8,
+        "missing": 0
+      },
+      "diagnosticCount": 1,
+      "diagnostics": [
+        {
+          "level": "info",
+          "code": "DRY_RUN",
+          "message": "Mutation was planned locally and was not committed."
+        }
+      ],
+      "compatibilityVersion": "cli-project-session-v1",
+      "transaction": {
+        "id": "f96670d4-587b-425e-a6fd-f3b5e018c3ed",
+        "payload": [
+          {
+            "namespace": "instances",
+            "patches": [
+              {
+                "op": "remove",
+                "path": [
+                  "qMJdk4fkMyYMKuEeT1UfG",
+                  "children",
+                  2
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "lLxZMbW_QXOJC9wQU9xjN"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "FJj1uO3gBylOuyigQS7rV"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "JiNPIvlCRaOz_MLrf_Z1e"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "xYa9A7LdxHZ--5LR9dVK7"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "x-32jr8oK_ga2vX5mXHY8"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "d2ixYSw-lTor71mz31c8j"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "viCq-6FSlV-9q-BL5Xdzk"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "XuaR_8RD6DQdyDHHToeLc"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "MdSf07bDdY9oBUhEOcUml"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "6Yo1bjG5_t6uDJ-UmYOzj"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "bCf5nnnFv7V_PYLRkb2Gi"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "HCoKcZ8lqjPLVO23VbiyE"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "g7piwdIizJhnfSr1kPufZ"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "EoQY9zIO4eF04yf3Xh6c5"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "9hYQSo-Fsp2Vp2q1xbja_"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "nOCRE4wZ-tL3wwjGqhRqA"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "nov89w_BZ-SWGbRvTdYTQ"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "JjmEbkuhrBvn6yvtmoEDo"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "fwGbnmezNAYaEHlqIVPZT"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "HcAIh0DKlevJAWgCXXsne"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "wSlEbPQkiSPTbiOEJfPrQ"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "fnYycDJ8nsjHPy-rbwOaN"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "SbxoRLW6nftHOlrreb6cl"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "KK-3mkN_GqAlp0nryEEF_"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "0RmphxXLuE7TpL5veZk7K"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "UPnChHjM4_jaUlpqYzKdY"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "FpS19wVwH8ogQwhoHw6Nd"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "vQLsUBLsEYqgG-E1ALG8r"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "Yzkw7FSfPDSkgRRBKLcsy"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "SI7DyF-HsAKZqnLUX3yWy"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "4QP5OWMtx-9ykzZIm5XFu"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "hZhzEQhdoQKmzICluYcWz"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "NTTibTc5MFIHj6sy9R_1_"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "oCpqeiv7OEcy1ItSyIoWZ"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "CFiom0Jtg8Fn3FKrPevoT"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "y-E2KhoY7fjwD2T_69UfE"
+                ]
+              }
+            ]
+          },
+          {
+            "namespace": "props",
+            "patches": [
+              {
+                "op": "remove",
+                "path": [
+                  "oCfQv8Al_2XTSBJgdLgfm"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "lghd8CYLe5SOSBN1BIlKU"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "8_C4exWenyMp8-o81yDuW"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "Hi0TAUi6e-Y0gn5PSUZzQ"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "zAztfX6-EYLAMDB7O67jH"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "oeY9P0FI6g-lzE6uiRjpx"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "-CgM4oxETwdidI0_aDMax"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "lwJ-6q_rCiax95eFBtIrN"
+                ]
+              }
+            ]
+          },
+          {
+            "namespace": "styleSourceSelections",
+            "patches": [
+              {
+                "op": "remove",
+                "path": [
+                  "lLxZMbW_QXOJC9wQU9xjN"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "FJj1uO3gBylOuyigQS7rV"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "JiNPIvlCRaOz_MLrf_Z1e"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "x-32jr8oK_ga2vX5mXHY8"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "d2ixYSw-lTor71mz31c8j"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "viCq-6FSlV-9q-BL5Xdzk"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "XuaR_8RD6DQdyDHHToeLc"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "6Yo1bjG5_t6uDJ-UmYOzj"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "bCf5nnnFv7V_PYLRkb2Gi"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "HCoKcZ8lqjPLVO23VbiyE"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "g7piwdIizJhnfSr1kPufZ"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "9hYQSo-Fsp2Vp2q1xbja_"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "nOCRE4wZ-tL3wwjGqhRqA"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "nov89w_BZ-SWGbRvTdYTQ"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "JjmEbkuhrBvn6yvtmoEDo"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "HcAIh0DKlevJAWgCXXsne"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "wSlEbPQkiSPTbiOEJfPrQ"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "fnYycDJ8nsjHPy-rbwOaN"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "SbxoRLW6nftHOlrreb6cl"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "0RmphxXLuE7TpL5veZk7K"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "UPnChHjM4_jaUlpqYzKdY"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "FpS19wVwH8ogQwhoHw6Nd"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "vQLsUBLsEYqgG-E1ALG8r"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "SI7DyF-HsAKZqnLUX3yWy"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "4QP5OWMtx-9ykzZIm5XFu"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "hZhzEQhdoQKmzICluYcWz"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "NTTibTc5MFIHj6sy9R_1_"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "CFiom0Jtg8Fn3FKrPevoT"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "y-E2KhoY7fjwD2T_69UfE"
+                ]
+              }
+            ]
+          },
+          {
+            "namespace": "styleSources",
+            "patches": [
+              {
+                "op": "remove",
+                "path": [
+                  "ysxG0bUmbiMjIDjwc2HEv"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "nB0iHxSQdjIEczecNiyVi"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "okIXVgPnrzePAdZ81tTlg"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "PzWr27OzFOsDevptdDE2j"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "6zDjGVQoqypzW37omT7_S"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "Sbi3jDIo3Lyd_vOMDJgfu"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "vKiNY2pXgjuRDFTRdmgZy"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "4-QsQXt2R3_91TTt0UGrS"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "U_gO9eF5q2RxT7cQ6I9_T"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "4q5zx7eiqA4gu3eoVmgHd"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "ocE5Ku-U9ygkcsXvHLpCY"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "qFpTgDz9h1HnrWi5QQWLA"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "0wzDDTQuM1DYf4ezX8BK1"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "NKcDTKzA_DzDGWstEw2Sr"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "SaoyHAl4zC7SNjbqefjGt"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "UxnGf1XWGqXg9ro4XjT5H"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "rhRzn-BGRkDVf8IeG5TDm"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "AKWmTAeXY2LBHQ2fLUz9z"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "CPfgQeehMEO9l0k-8GccI"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "YjKbAQfbNo8wYF0XidNgp"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "EGB4-L_InM4X9LlcSPUt1"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "ngdHRS5YhJPxkpes246Pz"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "viVXy0xEQQlh3zqu_Wc4M"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "-HjkaXEdnoZKU_UMsF5ur"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "aj3N3AadTSUBHo2PmDY5d"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "bsjIyCsarIIW7V8eLuM_t"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "tMONBf_sq142qHIqbmqWG"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "EUOzwB-DqdLHWZVSN8A-m"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "-lXACNKoxdVMZly-6pUOn"
+                ]
+              }
+            ]
+          },
+          {
+            "namespace": "styles",
+            "patches": [
+              {
+                "op": "remove",
+                "path": [
+                  "ysxG0bUmbiMjIDjwc2HEv:WZLSuQjqWNGXKlCOEGEUJ:display:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "ysxG0bUmbiMjIDjwc2HEv:WZLSuQjqWNGXKlCOEGEUJ:gridTemplateColumns:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "ysxG0bUmbiMjIDjwc2HEv:WZLSuQjqWNGXKlCOEGEUJ:rowGap:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "ysxG0bUmbiMjIDjwc2HEv:WZLSuQjqWNGXKlCOEGEUJ:columnGap:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "nB0iHxSQdjIEczecNiyVi:WZLSuQjqWNGXKlCOEGEUJ:display:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "nB0iHxSQdjIEczecNiyVi:WZLSuQjqWNGXKlCOEGEUJ:rowGap:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "nB0iHxSQdjIEczecNiyVi:WZLSuQjqWNGXKlCOEGEUJ:columnGap:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "nB0iHxSQdjIEczecNiyVi:WZLSuQjqWNGXKlCOEGEUJ:alignItems:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "nB0iHxSQdjIEczecNiyVi:WZLSuQjqWNGXKlCOEGEUJ:textDecorationLine:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "nB0iHxSQdjIEczecNiyVi:WZLSuQjqWNGXKlCOEGEUJ:textDecorationStyle:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "nB0iHxSQdjIEczecNiyVi:WZLSuQjqWNGXKlCOEGEUJ:textDecorationColor:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "nB0iHxSQdjIEczecNiyVi:WZLSuQjqWNGXKlCOEGEUJ:paddingTop:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "nB0iHxSQdjIEczecNiyVi:WZLSuQjqWNGXKlCOEGEUJ:paddingRight:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "nB0iHxSQdjIEczecNiyVi:WZLSuQjqWNGXKlCOEGEUJ:paddingBottom:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "nB0iHxSQdjIEczecNiyVi:WZLSuQjqWNGXKlCOEGEUJ:paddingLeft:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "nB0iHxSQdjIEczecNiyVi:WZLSuQjqWNGXKlCOEGEUJ:borderTopWidth:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "nB0iHxSQdjIEczecNiyVi:WZLSuQjqWNGXKlCOEGEUJ:borderTopStyle:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "nB0iHxSQdjIEczecNiyVi:WZLSuQjqWNGXKlCOEGEUJ:borderTopColor:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "nB0iHxSQdjIEczecNiyVi:WZLSuQjqWNGXKlCOEGEUJ:color:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "okIXVgPnrzePAdZ81tTlg:WZLSuQjqWNGXKlCOEGEUJ:fontFamily:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "okIXVgPnrzePAdZ81tTlg:WZLSuQjqWNGXKlCOEGEUJ:fontSize:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "okIXVgPnrzePAdZ81tTlg:WZLSuQjqWNGXKlCOEGEUJ:color:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "okIXVgPnrzePAdZ81tTlg:WZLSuQjqWNGXKlCOEGEUJ:minWidth:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "PzWr27OzFOsDevptdDE2j:WZLSuQjqWNGXKlCOEGEUJ:display:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "PzWr27OzFOsDevptdDE2j:WZLSuQjqWNGXKlCOEGEUJ:fontSize:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "6zDjGVQoqypzW37omT7_S:WZLSuQjqWNGXKlCOEGEUJ:color:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "6zDjGVQoqypzW37omT7_S:WZLSuQjqWNGXKlCOEGEUJ:fontSize:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "Sbi3jDIo3Lyd_vOMDJgfu:WZLSuQjqWNGXKlCOEGEUJ:display:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "Sbi3jDIo3Lyd_vOMDJgfu:WZLSuQjqWNGXKlCOEGEUJ:rowGap:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "Sbi3jDIo3Lyd_vOMDJgfu:WZLSuQjqWNGXKlCOEGEUJ:columnGap:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "Sbi3jDIo3Lyd_vOMDJgfu:WZLSuQjqWNGXKlCOEGEUJ:alignItems:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "Sbi3jDIo3Lyd_vOMDJgfu:WZLSuQjqWNGXKlCOEGEUJ:textDecorationLine:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "Sbi3jDIo3Lyd_vOMDJgfu:WZLSuQjqWNGXKlCOEGEUJ:textDecorationStyle:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "Sbi3jDIo3Lyd_vOMDJgfu:WZLSuQjqWNGXKlCOEGEUJ:textDecorationColor:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "Sbi3jDIo3Lyd_vOMDJgfu:WZLSuQjqWNGXKlCOEGEUJ:paddingTop:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "Sbi3jDIo3Lyd_vOMDJgfu:WZLSuQjqWNGXKlCOEGEUJ:paddingRight:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "Sbi3jDIo3Lyd_vOMDJgfu:WZLSuQjqWNGXKlCOEGEUJ:paddingBottom:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "Sbi3jDIo3Lyd_vOMDJgfu:WZLSuQjqWNGXKlCOEGEUJ:paddingLeft:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "Sbi3jDIo3Lyd_vOMDJgfu:WZLSuQjqWNGXKlCOEGEUJ:borderTopWidth:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "Sbi3jDIo3Lyd_vOMDJgfu:WZLSuQjqWNGXKlCOEGEUJ:borderTopStyle:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "Sbi3jDIo3Lyd_vOMDJgfu:WZLSuQjqWNGXKlCOEGEUJ:borderTopColor:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "Sbi3jDIo3Lyd_vOMDJgfu:WZLSuQjqWNGXKlCOEGEUJ:color:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "vKiNY2pXgjuRDFTRdmgZy:WZLSuQjqWNGXKlCOEGEUJ:fontFamily:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "vKiNY2pXgjuRDFTRdmgZy:WZLSuQjqWNGXKlCOEGEUJ:fontSize:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "vKiNY2pXgjuRDFTRdmgZy:WZLSuQjqWNGXKlCOEGEUJ:color:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "vKiNY2pXgjuRDFTRdmgZy:WZLSuQjqWNGXKlCOEGEUJ:minWidth:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "4-QsQXt2R3_91TTt0UGrS:WZLSuQjqWNGXKlCOEGEUJ:display:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "4-QsQXt2R3_91TTt0UGrS:WZLSuQjqWNGXKlCOEGEUJ:fontSize:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "U_gO9eF5q2RxT7cQ6I9_T:WZLSuQjqWNGXKlCOEGEUJ:color:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "U_gO9eF5q2RxT7cQ6I9_T:WZLSuQjqWNGXKlCOEGEUJ:fontSize:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "4q5zx7eiqA4gu3eoVmgHd:WZLSuQjqWNGXKlCOEGEUJ:display:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "4q5zx7eiqA4gu3eoVmgHd:WZLSuQjqWNGXKlCOEGEUJ:rowGap:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "4q5zx7eiqA4gu3eoVmgHd:WZLSuQjqWNGXKlCOEGEUJ:columnGap:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "4q5zx7eiqA4gu3eoVmgHd:WZLSuQjqWNGXKlCOEGEUJ:alignItems:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "4q5zx7eiqA4gu3eoVmgHd:WZLSuQjqWNGXKlCOEGEUJ:textDecorationLine:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "4q5zx7eiqA4gu3eoVmgHd:WZLSuQjqWNGXKlCOEGEUJ:textDecorationStyle:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "4q5zx7eiqA4gu3eoVmgHd:WZLSuQjqWNGXKlCOEGEUJ:textDecorationColor:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "4q5zx7eiqA4gu3eoVmgHd:WZLSuQjqWNGXKlCOEGEUJ:paddingTop:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "4q5zx7eiqA4gu3eoVmgHd:WZLSuQjqWNGXKlCOEGEUJ:paddingRight:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "4q5zx7eiqA4gu3eoVmgHd:WZLSuQjqWNGXKlCOEGEUJ:paddingBottom:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "4q5zx7eiqA4gu3eoVmgHd:WZLSuQjqWNGXKlCOEGEUJ:paddingLeft:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "4q5zx7eiqA4gu3eoVmgHd:WZLSuQjqWNGXKlCOEGEUJ:borderTopWidth:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "4q5zx7eiqA4gu3eoVmgHd:WZLSuQjqWNGXKlCOEGEUJ:borderTopStyle:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "4q5zx7eiqA4gu3eoVmgHd:WZLSuQjqWNGXKlCOEGEUJ:borderTopColor:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "4q5zx7eiqA4gu3eoVmgHd:WZLSuQjqWNGXKlCOEGEUJ:color:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "ocE5Ku-U9ygkcsXvHLpCY:WZLSuQjqWNGXKlCOEGEUJ:fontFamily:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "ocE5Ku-U9ygkcsXvHLpCY:WZLSuQjqWNGXKlCOEGEUJ:fontSize:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "ocE5Ku-U9ygkcsXvHLpCY:WZLSuQjqWNGXKlCOEGEUJ:color:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "ocE5Ku-U9ygkcsXvHLpCY:WZLSuQjqWNGXKlCOEGEUJ:minWidth:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "qFpTgDz9h1HnrWi5QQWLA:WZLSuQjqWNGXKlCOEGEUJ:display:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "qFpTgDz9h1HnrWi5QQWLA:WZLSuQjqWNGXKlCOEGEUJ:fontSize:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "0wzDDTQuM1DYf4ezX8BK1:WZLSuQjqWNGXKlCOEGEUJ:color:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "0wzDDTQuM1DYf4ezX8BK1:WZLSuQjqWNGXKlCOEGEUJ:fontSize:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "NKcDTKzA_DzDGWstEw2Sr:WZLSuQjqWNGXKlCOEGEUJ:display:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "NKcDTKzA_DzDGWstEw2Sr:WZLSuQjqWNGXKlCOEGEUJ:rowGap:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "NKcDTKzA_DzDGWstEw2Sr:WZLSuQjqWNGXKlCOEGEUJ:columnGap:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "NKcDTKzA_DzDGWstEw2Sr:WZLSuQjqWNGXKlCOEGEUJ:alignItems:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "NKcDTKzA_DzDGWstEw2Sr:WZLSuQjqWNGXKlCOEGEUJ:textDecorationLine:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "NKcDTKzA_DzDGWstEw2Sr:WZLSuQjqWNGXKlCOEGEUJ:textDecorationStyle:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "NKcDTKzA_DzDGWstEw2Sr:WZLSuQjqWNGXKlCOEGEUJ:textDecorationColor:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "NKcDTKzA_DzDGWstEw2Sr:WZLSuQjqWNGXKlCOEGEUJ:paddingTop:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "NKcDTKzA_DzDGWstEw2Sr:WZLSuQjqWNGXKlCOEGEUJ:paddingRight:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "NKcDTKzA_DzDGWstEw2Sr:WZLSuQjqWNGXKlCOEGEUJ:paddingBottom:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "NKcDTKzA_DzDGWstEw2Sr:WZLSuQjqWNGXKlCOEGEUJ:paddingLeft:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "NKcDTKzA_DzDGWstEw2Sr:WZLSuQjqWNGXKlCOEGEUJ:borderTopWidth:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "NKcDTKzA_DzDGWstEw2Sr:WZLSuQjqWNGXKlCOEGEUJ:borderTopStyle:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "NKcDTKzA_DzDGWstEw2Sr:WZLSuQjqWNGXKlCOEGEUJ:borderTopColor:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "NKcDTKzA_DzDGWstEw2Sr:WZLSuQjqWNGXKlCOEGEUJ:color:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "SaoyHAl4zC7SNjbqefjGt:WZLSuQjqWNGXKlCOEGEUJ:fontFamily:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "SaoyHAl4zC7SNjbqefjGt:WZLSuQjqWNGXKlCOEGEUJ:fontSize:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "SaoyHAl4zC7SNjbqefjGt:WZLSuQjqWNGXKlCOEGEUJ:color:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "SaoyHAl4zC7SNjbqefjGt:WZLSuQjqWNGXKlCOEGEUJ:minWidth:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "UxnGf1XWGqXg9ro4XjT5H:WZLSuQjqWNGXKlCOEGEUJ:display:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "UxnGf1XWGqXg9ro4XjT5H:WZLSuQjqWNGXKlCOEGEUJ:fontSize:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "rhRzn-BGRkDVf8IeG5TDm:WZLSuQjqWNGXKlCOEGEUJ:color:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "rhRzn-BGRkDVf8IeG5TDm:WZLSuQjqWNGXKlCOEGEUJ:fontSize:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "AKWmTAeXY2LBHQ2fLUz9z:WZLSuQjqWNGXKlCOEGEUJ:display:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "AKWmTAeXY2LBHQ2fLUz9z:WZLSuQjqWNGXKlCOEGEUJ:rowGap:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "AKWmTAeXY2LBHQ2fLUz9z:WZLSuQjqWNGXKlCOEGEUJ:columnGap:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "AKWmTAeXY2LBHQ2fLUz9z:WZLSuQjqWNGXKlCOEGEUJ:alignItems:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "AKWmTAeXY2LBHQ2fLUz9z:WZLSuQjqWNGXKlCOEGEUJ:textDecorationLine:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "AKWmTAeXY2LBHQ2fLUz9z:WZLSuQjqWNGXKlCOEGEUJ:textDecorationStyle:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "AKWmTAeXY2LBHQ2fLUz9z:WZLSuQjqWNGXKlCOEGEUJ:textDecorationColor:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "AKWmTAeXY2LBHQ2fLUz9z:WZLSuQjqWNGXKlCOEGEUJ:paddingTop:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "AKWmTAeXY2LBHQ2fLUz9z:WZLSuQjqWNGXKlCOEGEUJ:paddingRight:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "AKWmTAeXY2LBHQ2fLUz9z:WZLSuQjqWNGXKlCOEGEUJ:paddingBottom:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "AKWmTAeXY2LBHQ2fLUz9z:WZLSuQjqWNGXKlCOEGEUJ:paddingLeft:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "AKWmTAeXY2LBHQ2fLUz9z:WZLSuQjqWNGXKlCOEGEUJ:borderTopWidth:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "AKWmTAeXY2LBHQ2fLUz9z:WZLSuQjqWNGXKlCOEGEUJ:borderTopStyle:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "AKWmTAeXY2LBHQ2fLUz9z:WZLSuQjqWNGXKlCOEGEUJ:borderTopColor:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "AKWmTAeXY2LBHQ2fLUz9z:WZLSuQjqWNGXKlCOEGEUJ:color:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "CPfgQeehMEO9l0k-8GccI:WZLSuQjqWNGXKlCOEGEUJ:fontFamily:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "CPfgQeehMEO9l0k-8GccI:WZLSuQjqWNGXKlCOEGEUJ:fontSize:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "CPfgQeehMEO9l0k-8GccI:WZLSuQjqWNGXKlCOEGEUJ:color:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "CPfgQeehMEO9l0k-8GccI:WZLSuQjqWNGXKlCOEGEUJ:minWidth:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "YjKbAQfbNo8wYF0XidNgp:WZLSuQjqWNGXKlCOEGEUJ:display:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "YjKbAQfbNo8wYF0XidNgp:WZLSuQjqWNGXKlCOEGEUJ:fontSize:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "EGB4-L_InM4X9LlcSPUt1:WZLSuQjqWNGXKlCOEGEUJ:color:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "EGB4-L_InM4X9LlcSPUt1:WZLSuQjqWNGXKlCOEGEUJ:fontSize:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "ngdHRS5YhJPxkpes246Pz:WZLSuQjqWNGXKlCOEGEUJ:display:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "ngdHRS5YhJPxkpes246Pz:WZLSuQjqWNGXKlCOEGEUJ:rowGap:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "ngdHRS5YhJPxkpes246Pz:WZLSuQjqWNGXKlCOEGEUJ:columnGap:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "ngdHRS5YhJPxkpes246Pz:WZLSuQjqWNGXKlCOEGEUJ:alignItems:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "ngdHRS5YhJPxkpes246Pz:WZLSuQjqWNGXKlCOEGEUJ:textDecorationLine:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "ngdHRS5YhJPxkpes246Pz:WZLSuQjqWNGXKlCOEGEUJ:textDecorationStyle:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "ngdHRS5YhJPxkpes246Pz:WZLSuQjqWNGXKlCOEGEUJ:textDecorationColor:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "ngdHRS5YhJPxkpes246Pz:WZLSuQjqWNGXKlCOEGEUJ:paddingTop:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "ngdHRS5YhJPxkpes246Pz:WZLSuQjqWNGXKlCOEGEUJ:paddingRight:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "ngdHRS5YhJPxkpes246Pz:WZLSuQjqWNGXKlCOEGEUJ:paddingBottom:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "ngdHRS5YhJPxkpes246Pz:WZLSuQjqWNGXKlCOEGEUJ:paddingLeft:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "ngdHRS5YhJPxkpes246Pz:WZLSuQjqWNGXKlCOEGEUJ:borderTopWidth:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "ngdHRS5YhJPxkpes246Pz:WZLSuQjqWNGXKlCOEGEUJ:borderTopStyle:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "ngdHRS5YhJPxkpes246Pz:WZLSuQjqWNGXKlCOEGEUJ:borderTopColor:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "ngdHRS5YhJPxkpes246Pz:WZLSuQjqWNGXKlCOEGEUJ:color:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "viVXy0xEQQlh3zqu_Wc4M:WZLSuQjqWNGXKlCOEGEUJ:fontFamily:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "viVXy0xEQQlh3zqu_Wc4M:WZLSuQjqWNGXKlCOEGEUJ:fontSize:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "viVXy0xEQQlh3zqu_Wc4M:WZLSuQjqWNGXKlCOEGEUJ:color:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "viVXy0xEQQlh3zqu_Wc4M:WZLSuQjqWNGXKlCOEGEUJ:minWidth:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "-HjkaXEdnoZKU_UMsF5ur:WZLSuQjqWNGXKlCOEGEUJ:display:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "-HjkaXEdnoZKU_UMsF5ur:WZLSuQjqWNGXKlCOEGEUJ:fontSize:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "aj3N3AadTSUBHo2PmDY5d:WZLSuQjqWNGXKlCOEGEUJ:color:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "aj3N3AadTSUBHo2PmDY5d:WZLSuQjqWNGXKlCOEGEUJ:fontSize:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "bsjIyCsarIIW7V8eLuM_t:WZLSuQjqWNGXKlCOEGEUJ:display:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "bsjIyCsarIIW7V8eLuM_t:WZLSuQjqWNGXKlCOEGEUJ:rowGap:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "bsjIyCsarIIW7V8eLuM_t:WZLSuQjqWNGXKlCOEGEUJ:columnGap:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "bsjIyCsarIIW7V8eLuM_t:WZLSuQjqWNGXKlCOEGEUJ:alignItems:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "bsjIyCsarIIW7V8eLuM_t:WZLSuQjqWNGXKlCOEGEUJ:textDecorationLine:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "bsjIyCsarIIW7V8eLuM_t:WZLSuQjqWNGXKlCOEGEUJ:textDecorationStyle:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "bsjIyCsarIIW7V8eLuM_t:WZLSuQjqWNGXKlCOEGEUJ:textDecorationColor:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "bsjIyCsarIIW7V8eLuM_t:WZLSuQjqWNGXKlCOEGEUJ:paddingTop:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "bsjIyCsarIIW7V8eLuM_t:WZLSuQjqWNGXKlCOEGEUJ:paddingRight:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "bsjIyCsarIIW7V8eLuM_t:WZLSuQjqWNGXKlCOEGEUJ:paddingBottom:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "bsjIyCsarIIW7V8eLuM_t:WZLSuQjqWNGXKlCOEGEUJ:paddingLeft:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "bsjIyCsarIIW7V8eLuM_t:WZLSuQjqWNGXKlCOEGEUJ:borderTopWidth:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "bsjIyCsarIIW7V8eLuM_t:WZLSuQjqWNGXKlCOEGEUJ:borderTopStyle:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "bsjIyCsarIIW7V8eLuM_t:WZLSuQjqWNGXKlCOEGEUJ:borderTopColor:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "bsjIyCsarIIW7V8eLuM_t:WZLSuQjqWNGXKlCOEGEUJ:borderBottomWidth:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "bsjIyCsarIIW7V8eLuM_t:WZLSuQjqWNGXKlCOEGEUJ:borderBottomStyle:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "bsjIyCsarIIW7V8eLuM_t:WZLSuQjqWNGXKlCOEGEUJ:borderBottomColor:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "bsjIyCsarIIW7V8eLuM_t:WZLSuQjqWNGXKlCOEGEUJ:color:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "tMONBf_sq142qHIqbmqWG:WZLSuQjqWNGXKlCOEGEUJ:fontFamily:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "tMONBf_sq142qHIqbmqWG:WZLSuQjqWNGXKlCOEGEUJ:fontSize:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "tMONBf_sq142qHIqbmqWG:WZLSuQjqWNGXKlCOEGEUJ:color:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "tMONBf_sq142qHIqbmqWG:WZLSuQjqWNGXKlCOEGEUJ:minWidth:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "EUOzwB-DqdLHWZVSN8A-m:WZLSuQjqWNGXKlCOEGEUJ:display:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "EUOzwB-DqdLHWZVSN8A-m:WZLSuQjqWNGXKlCOEGEUJ:fontSize:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "-lXACNKoxdVMZly-6pUOn:WZLSuQjqWNGXKlCOEGEUJ:color:"
+                ]
+              },
+              {
+                "op": "remove",
+                "path": [
+                  "-lXACNKoxdVMZly-6pUOn:WZLSuQjqWNGXKlCOEGEUJ:fontSize:"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "next": [
+      "Review the planned result and transaction. To commit the unchanged destructive operation, retry with confirmDestructive: true and this confirmationToken before it expires."
+    ],
+    "confirmation": {
+      "required": true,
+      "operation": "delete-instance",
+      "token": "mxrtj6rc.CwkExnC4F1UQNP3bcXJIEAZkRHAwhoXVG898cXhMFAc",
+      "expiresAt": "2026-12-17T17:13:38.040Z",
+      "summary": {
+        "namespaces": [
+          "instances",
+          "props",
+          "styleSourceSelections",
+          "styleSources",
+          "styles"
+        ],
+        "changeCount": 5,
+        "patchCount": 271,
+        "patchOperations": {
+          "remove": 271
+        }
+      }
+    }
+  }
+}

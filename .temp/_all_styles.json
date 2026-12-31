@@ -1,0 +1,24 @@
+[webstudio mcp] single-op-call get-styles started
+[webstudio mcp] single-op-call get-styles failed in 245ms: Operation input is invalid.
+limit: Invalid input (number:maximum:200). Example: 1.
+{
+  "ok": false,
+  "error": {
+    "code": "INVALID_INPUT",
+    "message": "Operation input is invalid.\nlimit: Invalid input (number:maximum:200). Example: 1.",
+    "issues": [
+      {
+        "code": "too_big",
+        "path": [
+          "limit"
+        ],
+        "message": "Invalid input",
+        "constraint": "number:maximum:200",
+        "example": 1
+      }
+    ]
+  },
+  "meta": {
+    "elapsedMs": 245
+  }
+}

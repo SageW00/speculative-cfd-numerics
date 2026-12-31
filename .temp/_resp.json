@@ -1,0 +1,637 @@
+[webstudio mcp] single-op-call verify-page-responsive started
+[webstudio mcp] single-op-call verify-page-responsive succeeded in 20237ms; committed=false
+{
+  "ok": true,
+  "data": {
+    "screenshots": [
+      {
+        "output": "/home/sagewoo/.hermes/cache/scratch/webstudio-screenshot-1797527167756-0-0.png",
+        "browserPath": "/usr/bin/google-chrome",
+        "browser": "chrome",
+        "viewport": {
+          "width": 991,
+          "height": 1024
+        },
+        "fullPage": false,
+        "elapsedMs": 14081,
+        "warnings": [],
+        "previewMode": "iterative",
+        "renderedProjectId": "add5c38e-699f-4850-9799-8e016c2b1579",
+        "renderedProjectVersion": 533,
+        "lifecycleTimings": {
+          "previewRefreshMs": 3930,
+          "captureMs": 15893,
+          "totalMs": 19823
+        },
+        "navigation": {
+          "requestedUrl": "http://127.0.0.1:39895/",
+          "finalUrl": "http://127.0.0.1:39895/",
+          "status": 200,
+          "statusText": "OK",
+          "mimeType": "text/html",
+          "redirects": [],
+          "documentReadyState": "complete",
+          "layoutStable": true,
+          "generatedSiteRootPresent": true,
+          "projectId": "add5c38e-699f-4850-9799-8e016c2b1579",
+          "projectVersion": 533
+        },
+        "layout": {
+          "documentType": "text/html",
+          "viewportWidth": 991,
+          "viewportHeight": 1024,
+          "contentWidth": 991,
+          "contentHeight": 6413,
+          "horizontalOverflow": false,
+          "elementGeometry": {
+            "total": 0,
+            "sampled": 0,
+            "truncated": false,
+            "elements": []
+          },
+          "timings": {
+            "wallMs": 14081,
+            "targetSetupMs": 231,
+            "navigationMs": 13673,
+            "readinessMs": 300,
+            "imageInspectionMs": 1,
+            "resourceInspectionMs": 1,
+            "screenshotMs": 79,
+            "artifactWriteMs": 1,
+            "targetCleanupMs": 0
+          },
+          "navigation": {
+            "requestedUrl": "http://127.0.0.1:39895/",
+            "finalUrl": "http://127.0.0.1:39895/",
+            "status": 200,
+            "statusText": "OK",
+            "mimeType": "text/html",
+            "redirects": [],
+            "documentReadyState": "complete",
+            "layoutStable": true,
+            "generatedSiteRootPresent": true,
+            "projectId": "add5c38e-699f-4850-9799-8e016c2b1579",
+            "projectVersion": 533
+          }
+        },
+        "timings": {
+          "wallMs": 14081,
+          "targetSetupMs": 231,
+          "navigationMs": 13673,
+          "readinessMs": 300,
+          "imageInspectionMs": 1,
+          "resourceInspectionMs": 1,
+          "screenshotMs": 79,
+          "artifactWriteMs": 1,
+          "targetCleanupMs": 0
+        }
+      },
+      {
+        "output": "/home/sagewoo/.hermes/cache/scratch/webstudio-screenshot-1797527167756-0-1.png",
+        "browserPath": "/usr/bin/google-chrome",
+        "browser": "chrome",
+        "viewport": {
+          "width": 768,
+          "height": 1024
+        },
+        "fullPage": false,
+        "elapsedMs": 393,
+        "warnings": [],
+        "previewMode": "iterative",
+        "renderedProjectId": "add5c38e-699f-4850-9799-8e016c2b1579",
+        "renderedProjectVersion": 533,
+        "lifecycleTimings": {
+          "previewRefreshMs": 3930,
+          "captureMs": 15893,
+          "totalMs": 19823
+        },
+        "navigation": {
+          "requestedUrl": "http://127.0.0.1:39895/",
+          "finalUrl": "http://127.0.0.1:39895/",
+          "status": 200,
+          "statusText": "OK",
+          "mimeType": "text/html",
+          "redirects": [],
+          "documentReadyState": "complete",
+          "layoutStable": true,
+          "generatedSiteRootPresent": true,
+          "projectId": "add5c38e-699f-4850-9799-8e016c2b1579",
+          "projectVersion": 533
+        },
+        "layout": {
+          "documentType": "text/html",
+          "viewportWidth": 768,
+          "viewportHeight": 1024,
+          "contentWidth": 768,
+          "contentHeight": 7400,
+          "horizontalOverflow": false,
+          "elementGeometry": {
+            "total": 0,
+            "sampled": 0,
+            "truncated": false,
+            "elements": []
+          },
+          "timings": {
+            "wallMs": 393,
+            "targetSetupMs": 0,
+            "navigationMs": 0,
+            "readinessMs": 287,
+            "imageInspectionMs": 0,
+            "resourceInspectionMs": 0,
+            "screenshotMs": 71,
+            "artifactWriteMs": 0,
+            "targetCleanupMs": 0
+          },
+          "navigation": {
+            "requestedUrl": "http://127.0.0.1:39895/",
+            "finalUrl": "http://127.0.0.1:39895/",
+            "status": 200,
+            "statusText": "OK",
+            "mimeType": "text/html",
+            "redirects": [],
+            "documentReadyState": "complete",
+            "layoutStable": true,
+            "generatedSiteRootPresent": true,
+            "projectId": "add5c38e-699f-4850-9799-8e016c2b1579",
+            "projectVersion": 533
+          }
+        },
+        "timings": {
+          "wallMs": 393,
+          "targetSetupMs": 0,
+          "navigationMs": 0,
+          "readinessMs": 287,
+          "imageInspectionMs": 0,
+          "resourceInspectionMs": 0,
+          "screenshotMs": 71,
+          "artifactWriteMs": 0,
+          "targetCleanupMs": 0
+        }
+      },
+      {
+        "output": "/home/sagewoo/.hermes/cache/scratch/webstudio-screenshot-1797527167756-0-2.png",
+        "browserPath": "/usr/bin/google-chrome",
+        "browser": "chrome",
+        "viewport": {
+          "width": 767,
+          "height": 1024
+        },
+        "fullPage": false,
+        "elapsedMs": 383,
+        "warnings": [],
+        "previewMode": "iterative",
+        "renderedProjectId": "add5c38e-699f-4850-9799-8e016c2b1579",
+        "renderedProjectVersion": 533,
+        "lifecycleTimings": {
+          "previewRefreshMs": 3930,
+          "captureMs": 15893,
+          "totalMs": 19823
+        },
+        "navigation": {
+          "requestedUrl": "http://127.0.0.1:39895/",
+          "finalUrl": "http://127.0.0.1:39895/",
+          "status": 200,
+          "statusText": "OK",
+          "mimeType": "text/html",
+          "redirects": [],
+          "documentReadyState": "complete",
+          "layoutStable": true,
+          "generatedSiteRootPresent": true,
+          "projectId": "add5c38e-699f-4850-9799-8e016c2b1579",
+          "projectVersion": 533
+        },
+        "layout": {
+          "documentType": "text/html",
+          "viewportWidth": 767,
+          "viewportHeight": 1024,
+          "contentWidth": 767,
+          "contentHeight": 7400,
+          "horizontalOverflow": false,
+          "elementGeometry": {
+            "total": 0,
+            "sampled": 0,
+            "truncated": false,
+            "elements": []
+          },
+          "timings": {
+            "wallMs": 383,
+            "targetSetupMs": 0,
+            "navigationMs": 0,
+            "readinessMs": 287,
+            "imageInspectionMs": 0,
+            "resourceInspectionMs": 0,
+            "screenshotMs": 73,
+            "artifactWriteMs": 0,
+            "targetCleanupMs": 0
+          },
+          "navigation": {
+            "requestedUrl": "http://127.0.0.1:39895/",
+            "finalUrl": "http://127.0.0.1:39895/",
+            "status": 200,
+            "statusText": "OK",
+            "mimeType": "text/html",
+            "redirects": [],
+            "documentReadyState": "complete",
+            "layoutStable": true,
+            "generatedSiteRootPresent": true,
+            "projectId": "add5c38e-699f-4850-9799-8e016c2b1579",
+            "projectVersion": 533
+          }
+        },
+        "timings": {
+          "wallMs": 383,
+          "targetSetupMs": 0,
+          "navigationMs": 0,
+          "readinessMs": 287,
+          "imageInspectionMs": 0,
+          "resourceInspectionMs": 0,
+          "screenshotMs": 73,
+          "artifactWriteMs": 0,
+          "targetCleanupMs": 0
+        }
+      },
+      {
+        "output": "/home/sagewoo/.hermes/cache/scratch/webstudio-screenshot-1797527167756-0-3.png",
+        "browserPath": "/usr/bin/google-chrome",
+        "browser": "chrome",
+        "viewport": {
+          "width": 479,
+          "height": 1024
+        },
+        "fullPage": false,
+        "elapsedMs": 376,
+        "warnings": [],
+        "previewMode": "iterative",
+        "renderedProjectId": "add5c38e-699f-4850-9799-8e016c2b1579",
+        "renderedProjectVersion": 533,
+        "lifecycleTimings": {
+          "previewRefreshMs": 3930,
+          "captureMs": 15893,
+          "totalMs": 19823
+        },
+        "navigation": {
+          "requestedUrl": "http://127.0.0.1:39895/",
+          "finalUrl": "http://127.0.0.1:39895/",
+          "status": 200,
+          "statusText": "OK",
+          "mimeType": "text/html",
+          "redirects": [],
+          "documentReadyState": "complete",
+          "layoutStable": true,
+          "generatedSiteRootPresent": true,
+          "projectId": "add5c38e-699f-4850-9799-8e016c2b1579",
+          "projectVersion": 533
+        },
+        "layout": {
+          "documentType": "text/html",
+          "viewportWidth": 479,
+          "viewportHeight": 1024,
+          "contentWidth": 636,
+          "contentHeight": 8719,
+          "horizontalOverflow": true,
+          "elementGeometry": {
+            "total": 0,
+            "sampled": 0,
+            "truncated": false,
+            "elements": []
+          },
+          "timings": {
+            "wallMs": 376,
+            "targetSetupMs": 0,
+            "navigationMs": 0,
+            "readinessMs": 286,
+            "imageInspectionMs": 0,
+            "resourceInspectionMs": 0,
+            "screenshotMs": 65,
+            "artifactWriteMs": 1,
+            "targetCleanupMs": 12
+          },
+          "navigation": {
+            "requestedUrl": "http://127.0.0.1:39895/",
+            "finalUrl": "http://127.0.0.1:39895/",
+            "status": 200,
+            "statusText": "OK",
+            "mimeType": "text/html",
+            "redirects": [],
+            "documentReadyState": "complete",
+            "layoutStable": true,
+            "generatedSiteRootPresent": true,
+            "projectId": "add5c38e-699f-4850-9799-8e016c2b1579",
+            "projectVersion": 533
+          }
+        },
+        "timings": {
+          "wallMs": 376,
+          "targetSetupMs": 0,
+          "navigationMs": 0,
+          "readinessMs": 286,
+          "imageInspectionMs": 0,
+          "resourceInspectionMs": 0,
+          "screenshotMs": 65,
+          "artifactWriteMs": 1,
+          "targetCleanupMs": 12
+        }
+      }
+    ],
+    "audit": {
+      "contractVersion": 2,
+      "projectVersion": 533,
+      "scopes": [
+        "accessibility",
+        "security",
+        "seo",
+        "assets",
+        "styles",
+        "performance"
+      ],
+      "pageFilter": {
+        "pageId": "tRi135poWNEuHTuFHUH6c",
+        "pagePath": "/",
+        "projectWideScopes": [
+          "assets",
+          "styles",
+          "performance"
+        ]
+      },
+      "summary": {
+        "total": 35,
+        "selectedTotal": 35,
+        "bySeverity": {
+          "error": 0,
+          "warning": 2,
+          "info": 33
+        },
+        "byScope": {
+          "accessibility": 2,
+          "security": 0,
+          "seo": 0,
+          "assets": 1,
+          "styles": 31,
+          "performance": 1,
+          "craft": 0
+        }
+      },
+      "skippedCheckCount": 0,
+      "manualCheckCount": 3,
+      "renderedCheckCount": 0,
+      "renderedIssueCount": 0,
+      "renderedFailureCount": 0,
+      "renderedState": "complete",
+      "renderedPlan": null,
+      "renderedCaptureSummary": {
+        "planned": 0,
+        "passed": 0,
+        "issues": 0,
+        "skipped": 0,
+        "failed": 0
+      },
+      "renderedCaptureStatuses": [],
+      "renderedArtifactManifest": null,
+      "generatedBuildSummary": null,
+      "nextCursor": "%7B%22version%22%3A533%2C%22offset%22%3A20%2C%22signature%22%3A%22%7B%5C%22scopes%5C%22%3A%5B%5C%22accessibility%5C%22%2C%5C%22assets%5C%22%2C%5C%22performance%5C%22%2C%5C%22security%5C%22%2C%5C%22seo%5C%22%2C%5C%22styles%5C%22%5D%2C%5C%22severities%5C%22%3A%5B%5C%22error%5C%22%2C%5C%22info%5C%22%2C%5C%22warning%5C%22%5D%2C%5C%22pageId%5C%22%3A%5C%22tRi135poWNEuHTuFHUH6c%5C%22%2C%5C%22verbose%5C%22%3Afalse%7D%22%7D",
+      "profileStatuses": [],
+      "verbose": false,
+      "findings": [
+        {
+          "id": "accessibility/missing-image-description/assetId:rWd0SNCZJwxQmkQ-janBB/instanceId:yeCMvqQ_rh7TmOpgVafqz",
+          "scope": "accessibility",
+          "ruleId": "missing-image-description",
+          "severity": "warning",
+          "message": "Image asset has no description or decorative marker.",
+          "location": {
+            "instanceId": "yeCMvqQ_rh7TmOpgVafqz",
+            "assetId": "rWd0SNCZJwxQmkQ-janBB"
+          }
+        },
+        {
+          "id": "accessibility/missing-main-landmark/pageId:tRi135poWNEuHTuFHUH6c/pagePath:/",
+          "scope": "accessibility",
+          "ruleId": "missing-main-landmark",
+          "severity": "warning",
+          "message": "Page has no main landmark.",
+          "location": {
+            "pageId": "tRi135poWNEuHTuFHUH6c",
+            "pagePath": "/"
+          }
+        },
+        {
+          "id": "assets/unused-asset/assetId:R4PDq8k7jOgj8xoYqR0V-",
+          "scope": "assets",
+          "ruleId": "unused-asset",
+          "severity": "info",
+          "message": "Asset has no project references.",
+          "location": {
+            "assetId": "R4PDq8k7jOgj8xoYqR0V-"
+          }
+        },
+        {
+          "id": "performance/atomic-css-disabled/project",
+          "scope": "performance",
+          "ruleId": "atomic-css-disabled",
+          "severity": "info",
+          "message": "Atomic CSS generation is disabled. Published CSS may be substantially larger.",
+          "location": {}
+        },
+        {
+          "id": "styles/unused-breakpoint/breakpointId:S-iN7hxl1f1aLe065Gxof",
+          "scope": "styles",
+          "ruleId": "unused-breakpoint",
+          "severity": "info",
+          "message": "Breakpoint has no style declarations. Remove it or add responsive styles.",
+          "location": {
+            "breakpointId": "S-iN7hxl1f1aLe065Gxof"
+          }
+        },
+        {
+          "id": "styles/unused-breakpoint/breakpointId:SlZFcTYjC6JRz-J-fR4Mw",
+          "scope": "styles",
+          "ruleId": "unused-breakpoint",
+          "severity": "info",
+          "message": "Breakpoint has no style declarations. Remove it or add responsive styles.",
+          "location": {
+            "breakpointId": "SlZFcTYjC6JRz-J-fR4Mw"
+          }
+        },
+        {
+          "id": "styles/unused-css-variable/cssVariableName:--color-accent-primary-hover/cssVariableScope::root/propName:--color-accent-primary-hover",
+          "scope": "styles",
+          "ruleId": "unused-css-variable",
+          "severity": "info",
+          "message": "CSS variable has no references. Remove it or use it in a style or embed.",
+          "location": {
+            "propName": "--color-accent-primary-hover",
+            "cssVariableName": "--color-accent-primary-hover",
+            "cssVariableScope": ":root"
+          }
+        },
+        {
+          "id": "styles/unused-css-variable/cssVariableName:--color-accent-primary-subtle/cssVariableScope::root/propName:--color-accent-primary-subtle",
+          "scope": "styles",
+          "ruleId": "unused-css-variable",
+          "severity": "info",
+          "message": "CSS variable has no references. Remove it or use it in a style or embed.",
+          "location": {
+            "propName": "--color-accent-primary-subtle",
+            "cssVariableName": "--color-accent-primary-subtle",
+            "cssVariableScope": ":root"
+          }
+        },
+        {
+          "id": "styles/unused-css-variable/cssVariableName:--color-accent-primary/cssVariableScope::root/propName:--color-accent-primary",
+          "scope": "styles",
+          "ruleId": "unused-css-variable",
+          "severity": "info",
+          "message": "CSS variable has no references. Remove it or use it in a style or embed.",
+          "location": {
+            "propName": "--color-accent-primary",
+            "cssVariableName": "--color-accent-primary",
+            "cssVariableScope": ":root"
+          }
+        },
+        {
+          "id": "styles/unused-css-variable/cssVariableName:--color-accent-secondary-hover/cssVariableScope::root/propName:--color-accent-secondary-hover",
+          "scope": "styles",
+          "ruleId": "unused-css-variable",
+          "severity": "info",
+          "message": "CSS variable has no references. Remove it or use it in a style or embed.",
+          "location": {
+            "propName": "--color-accent-secondary-hover",
+            "cssVariableName": "--color-accent-secondary-hover",
+            "cssVariableScope": ":root"
+          }
+        },
+        {
+          "id": "styles/unused-css-variable/cssVariableName:--color-accent-secondary-subtle/cssVariableScope::root/propName:--color-accent-secondary-subtle",
+          "scope": "styles",
+          "ruleId": "unused-css-variable",
+          "severity": "info",
+          "message": "CSS variable has no references. Remove it or use it in a style or embed.",
+          "location": {
+            "propName": "--color-accent-secondary-subtle",
+            "cssVariableName": "--color-accent-secondary-subtle",
+            "cssVariableScope": ":root"
+          }
+        },
+        {
+          "id": "styles/unused-css-variable/cssVariableName:--color-accent-secondary/cssVariableScope::root/propName:--color-accent-secondary",
+          "scope": "styles",
+          "ruleId": "unused-css-variable",
+          "severity": "info",
+          "message": "CSS variable has no references. Remove it or use it in a style or embed.",
+          "location": {
+            "propName": "--color-accent-secondary",
+            "cssVariableName": "--color-accent-secondary",
+            "cssVariableScope": ":root"
+          }
+        },
+        {
+          "id": "styles/unused-css-variable/cssVariableName:--color-border/cssVariableScope::root/propName:--color-border",
+          "scope": "styles",
+          "ruleId": "unused-css-variable",
+          "severity": "info",
+          "message": "CSS variable has no references. Remove it or use it in a style or embed.",
+          "location": {
+            "propName": "--color-border",
+            "cssVariableName": "--color-border",
+            "cssVariableScope": ":root"
+          }
+        },
+        {
+          "id": "styles/unused-css-variable/cssVariableName:--color-surface-hover/cssVariableScope::root/propName:--color-surface-hover",
+          "scope": "styles",
+          "ruleId": "unused-css-variable",
+          "severity": "info",
+          "message": "CSS variable has no references. Remove it or use it in a style or embed.",
+          "location": {
+            "propName": "--color-surface-hover",
+            "cssVariableName": "--color-surface-hover",
+            "cssVariableScope": ":root"
+          }
+        },
+        {
+          "id": "styles/unused-css-variable/cssVariableName:--img-company-logo/cssVariableScope::root/propName:--img-company-logo",
+          "scope": "styles",
+          "ruleId": "unused-css-variable",
+          "severity": "info",
+          "message": "CSS variable has no references. Remove it or use it in a style or embed.",
+          "location": {
+            "propName": "--img-company-logo",
+            "cssVariableName": "--img-company-logo",
+            "cssVariableScope": ":root"
+          }
+        },
+        {
+          "id": "styles/unused-design-token/designTokenId:8wJvU4TZPseNQhZIoFOja",
+          "scope": "styles",
+          "ruleId": "unused-design-token",
+          "severity": "info",
+          "message": "Design token is not used by any instances.",
+          "location": {
+            "designTokenId": "8wJvU4TZPseNQhZIoFOja"
+          }
+        },
+        {
+          "id": "styles/unused-design-token/designTokenId:AAGkV7DcSbCwhpgmgHnq6",
+          "scope": "styles",
+          "ruleId": "unused-design-token",
+          "severity": "info",
+          "message": "Design token is not used by any instances.",
+          "location": {
+            "designTokenId": "AAGkV7DcSbCwhpgmgHnq6"
+          }
+        },
+        {
+          "id": "styles/unused-design-token/designTokenId:DmEREYrDgjKHPygOYBuKv",
+          "scope": "styles",
+          "ruleId": "unused-design-token",
+          "severity": "info",
+          "message": "Design token is not used by any instances.",
+          "location": {
+            "designTokenId": "DmEREYrDgjKHPygOYBuKv"
+          }
+        },
+        {
+          "id": "styles/unused-design-token/designTokenId:HzOJ7KEFUYjVJ80QHtWk1",
+          "scope": "styles",
+          "ruleId": "unused-design-token",
+          "severity": "info",
+          "message": "Design token is not used by any instances.",
+          "location": {
+            "designTokenId": "HzOJ7KEFUYjVJ80QHtWk1"
+          }
+        },
+        {
+          "id": "styles/unused-design-token/designTokenId:iBbMC2_JsWYqCIwiwaqGU",
+          "scope": "styles",
+          "ruleId": "unused-design-token",
+          "severity": "info",
+          "message": "Design token is not used by any instances.",
+          "location": {
+            "designTokenId": "iBbMC2_JsWYqCIwiwaqGU"
+          }
+        }
+      ],
+      "renderedIssueSummaries": [],
+      "renderedFailureSummaries": []
+    }
+  },
+  "meta": {
+    "session": {
+      "operationId": "workflow.verify-page-responsive",
+      "projectId": "add5c38e-699f-4850-9799-8e016c2b1579",
+      "buildId": "46f15987-4d51-49cf-9c3b-fc6837b94c2d",
+      "version": 533,
+      "source": "local",
+      "commitStatus": "not-applicable",
+      "committed": false,
+      "namespaceCounts": {
+        "read": 11,
+        "write": 0,
+        "invalidated": 0,
+        "missing": 0
+      },
+      "diagnosticCount": 0,
+      "compatibilityVersion": "cli-project-session-v1"
+    }
+  }
+}
