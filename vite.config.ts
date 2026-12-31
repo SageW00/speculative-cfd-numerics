@@ -6,7 +6,7 @@ const sourceConditions =
   process.env.WEBSTUDIO_LOCAL_CLI_BOOTSTRAPPED === "1" ? ["webstudio"] : [];
 
 export default defineConfig({
-  base: "/cfd-numerics/",
+  base: "/speculative-cfd-numerics/",
   css: { transformer: "lightningcss" },
   plugins: [react(), vike()],
   resolve: {
